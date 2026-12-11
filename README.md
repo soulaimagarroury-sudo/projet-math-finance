@@ -31,3 +31,13 @@ pip install -r requirements.txt
 jupyter lab
 ```
 Exécuter les notebooks dans l'ordre : `01` → `02` → `03` → `04` → `05`.
+
+## Dashboard React
+Le dossier `dashboard/` contient un dashboard React (Vite + Recharts) qui affiche **exactement** les résultats du notebook 05 : il lit `results/dashboard_data.json`, écrit par la dernière cellule du notebook. Cinq onglets : algorithmes, prédire, améliorer, en pratique, paramètres du HMM.
+
+```bash
+cd dashboard
+npm install      # une seule fois
+npm run dev      # puis ouvrir http://localhost:5173
+```
+Après avoir relancé le notebook 05, il suffit de recharger la page.

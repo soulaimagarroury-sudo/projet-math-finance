@@ -3,3 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 data/*_1h.csv
+
+# Dashboard React
+dashboard/node_modules/
+dashboard/dist/
